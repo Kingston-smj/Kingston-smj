@@ -1,6 +1,6 @@
 # Hi, I'm Adesola Oluwaseyifunmi Gabriel 👋
 
-**AI Engineer & Backend Developer** building local-first AI, developer tools, and Linux desktop apps — mostly in **Go, Python, C++ and Dart**.
+**Software Engineer | AI Engineer | Backend Developer** building local-first AI, developer tools, and Linux desktop apps — mostly in **Go, Python, C++ and Dart**.
 
 🚀 **Currently building:** a couple of AI projects in the pipeline — more coming soon.
 
